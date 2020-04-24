@@ -69,7 +69,7 @@ Authrization and postPhoto are not implemented at the moment.
 		- tags: String[] (`Tag` titles)
 - Output
 	- Success (Status Code: 201)
-		- createdPostId: Integer
+		- detail: String (Success Message)
 	- Failed (Status Code: 400)
 		- detail: String (Error Message)
 
@@ -102,7 +102,6 @@ Authrization and postPhoto are not implemented at the moment.
 		- post_id: Integer
 - Output
 	- Success (Status Code: 204)
-		- detail: String (Success Message)
 	- Failed (Status Code: 400, 404)
 		- detail: String (Error Message)
 
@@ -119,7 +118,7 @@ Authrization and postPhoto are not implemented at the moment.
 		- parentComment: Integer (`Comment` id; Optional)
 - Output
 	- Success (Status Code: 201)
-		- createdCommentId: Integer
+		- detail: String (Success Message)
 	- Failed (Status Code: 400)
 		- detail: String (Error Message)
 
@@ -145,7 +144,6 @@ Authrization and postPhoto are not implemented at the moment.
 		- comment_id: Integer
 - Output
 	- Success (Status Code: 204)
-		- detail: String (Success Message)
 	- Failed (Status Code: 400, 404)
 		- detail: String (Error Message)
 
